@@ -1,0 +1,33 @@
+from app.models.models import (
+    AffectedProduct,
+    AIAnalysis,
+    ExploitationEvidence,
+    IngestionLog,
+    IntelligenceSource,
+    Organization,
+    OrganizationAsset,
+    RiskScore,
+    RiskScoreHistory,
+    SecurityNews,
+    SystemEvent,
+    User,
+    Vulnerability,
+    VulnerabilityReference,
+)
+
+__all__ = [
+    "AffectedProduct",
+    "AIAnalysis",
+    "ExploitationEvidence",
+    "IngestionLog",
+    "IntelligenceSource",
+    "Organization",
+    "OrganizationAsset",
+    "RiskScore",
+    "RiskScoreHistory",
+    "SecurityNews",
+    "SystemEvent",
+    "User",
+    "Vulnerability",
+    "VulnerabilityReference",
+]
